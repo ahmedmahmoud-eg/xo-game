@@ -35,3 +35,4 @@ body.dark .cell { background: #2b2b2b; border-color: #888; }
 body.dark h1 { color: #eee; }
 .hint { font-size: 14px; color: #777; margin-bottom: 10px; }
 .cell.win { background: #fff3b0; border-color: #d33; }
+.cell { transition: background 0.2s; }
