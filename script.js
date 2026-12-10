@@ -95,3 +95,12 @@ function markWinner() {
 new MutationObserver(function () {
   if (status.textContent.indexOf('wins!') > -1) markWinner();
 }).observe(status, { childList: true, characterData: true, subtree: true });
+
+const resetScoreBtn = document.getElementById('resetScore');
+
+resetScoreBtn.addEventListener('click', function () {
+  sx = 0;
+  so = 0;
+  sd = 0;
+  scoreEl.textContent = 'X: 0  O: 0  Draws: 0';
+});
