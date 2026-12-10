@@ -66,14 +66,3 @@ restartBtn.addEventListener('click', function () {
   render();
   status.textContent = 'Player X turn';
 });
-const scoreEl = document.getElementById('score');
-let sx = 0, so = 0, sd = 0;
-
-new MutationObserver(function () {
-  const t = status.textContent;
-  if (t.indexOf('Player X wins') > -1) sx++;
-  else if (t.indexOf('Player O wins') > -1) so++;
-  else if (t === 'Draw!') sd++;
-  else return;
-  scoreEl.textContent = 'X: ' + sx + '  O: ' + so + '  Draws: ' + sd;
-}).observe(status, { childList: true, characterData: true, subtree: true });
