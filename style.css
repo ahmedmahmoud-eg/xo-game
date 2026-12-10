@@ -37,3 +37,4 @@ body.dark h1 { color: #eee; }
 .cell.win { background: #fff3b0; border-color: #d33; }
 .cell { transition: background 0.2s; }
 footer { margin-top: 30px; font-size: 14px; color: #888; }
+#resetScore { margin-left: 8px; padding: 6px 14px; cursor: pointer; }
