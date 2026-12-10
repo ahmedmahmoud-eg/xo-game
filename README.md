@@ -1,6 +1,6 @@
 # XO Game
 this is my first game 
-it's a simple XO game for tow players.
+it's a simple XO game for two players.
 # Live demo: https://ahmedmahmoud-eg.github.io/xo-game/
 ## Features
 - Two players on the same screen
