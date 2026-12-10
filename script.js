@@ -66,3 +66,10 @@ restartBtn.addEventListener('click', function () {
   render();
   status.textContent = 'Player X turn';
 });
+
+const themeBtn = document.getElementById('theme');
+
+themeBtn.addEventListener('click', function () {
+  document.body.classList.toggle('dark');
+  themeBtn.textContent = document.body.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+});
