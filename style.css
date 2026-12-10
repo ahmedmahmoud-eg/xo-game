@@ -30,3 +30,6 @@ h1 { color: #333; }
 #status { font-size: 20px; }
 #restart { padding: 10px 24px; font-size: 16px; cursor: pointer; }
 #score { font-size: 18px; margin-top: 10px; font-weight: bold; }
+body.dark { background: #1e1e1e; color: #eee; }
+body.dark .cell { background: #2b2b2b; border-color: #888; }
+body.dark h1 { color: #eee; }
