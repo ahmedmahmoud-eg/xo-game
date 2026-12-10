@@ -73,3 +73,10 @@ themeBtn.addEventListener('click', function () {
   document.body.classList.toggle('dark');
   themeBtn.textContent = document.body.classList.contains('dark') ? 'Light mode' : 'Dark mode';
 });
+
+document.addEventListener('keydown', function (e) {
+  const n = Number(e.key);
+  if (n >= 1 && n <= 9) {
+    play(n - 1);
+  }
+});
