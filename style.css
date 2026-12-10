@@ -29,3 +29,4 @@ h1 { color: #333; }
 .cell.o { color: #36c; }
 #status { font-size: 20px; }
 #restart { padding: 10px 24px; font-size: 16px; cursor: pointer; }
+#score { font-size: 18px; margin-top: 10px; font-weight: bold; }
