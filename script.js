@@ -80,3 +80,18 @@ document.addEventListener('keydown', function (e) {
     play(n - 1);
   }
 });
+
+function markWinner() {
+  for (let i = 0; i < wins.length; i++) {
+    const a = wins[i][0], b = wins[i][1], c = wins[i][2];
+    if (state[a] && state[a] === state[b] && state[a] === state[c]) {
+      cells[a].classList.add('win');
+      cells[b].classList.add('win');
+      cells[c].classList.add('win');
+    }
+  }
+}
+
+new MutationObserver(function () {
+  if (status.textContent.indexOf('wins!') > -1) markWinner();
+}).observe(status, { childList: true, characterData: true, subtree: true });
